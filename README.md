@@ -1,2 +1,25 @@
-# Pacman
-Développement d’un jeu Pacman en C avec la bibliothèque **SDL2** pour l’affichage graphique.   Le projet inclut la gestion des collisions, une IA simple pour les fantômes, et un système de score.     - Déplacement fluide du joueur avec gestion des collisions - Fantômes avec une IA de poursuite - Système de score - Interface graphique via SDL2
+# Pacman in C
+
+## 📌 Description
+Development of a Pacman game in C using the SDL2 graphics library.  
+Includes collision management, ghost AI, and a simple scoring system.
+
+## 🛠️ Technologies
+- Language: C  
+- Graphics: SDL2  
+- Collision detection  
+- Basic ghost AI  
+
+## 🚀 Results / Achievements
+- Implemented full Pacman mechanics (movement, collisions, scoring).  
+- Added a simple ghost AI for chasing the player.  
+- Built a graphical interface with SDL2 (cross-platform).  
+
+## 📷 Screenshot
+![Pacman Game](images/pacman.jpg)
+
+## ▶️ How to Run
+```bash
+git clone https://github.com/ryemele/pacman.git
+cd pacman
+make run
